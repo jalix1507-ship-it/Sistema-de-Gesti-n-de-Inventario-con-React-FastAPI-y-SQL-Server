@@ -1,0 +1,284 @@
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f1f5f9;
+}
+
+
+
+/* CONTENEDOR PRINCIPAL */
+
+.dashboard {
+
+  display: flex;
+  min-height: 100vh;
+
+}
+
+
+
+/* MENU LATERAL */
+
+.sidebar {
+
+  width: 260px;
+  background: #1e293b;
+  color: white;
+  padding: 25px 20px;
+
+}
+
+
+
+.sidebar h2 {
+
+  text-align: center;
+  margin-bottom: 35px;
+  font-size: 25px;
+
+}
+
+
+
+.sidebar ul {
+
+  list-style: none;
+  padding: 0;
+
+}
+
+
+
+.sidebar li {
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  padding: 15px;
+  margin-bottom: 10px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+  font-size: 16px;
+
+}
+
+
+
+.sidebar li:hover {
+
+  background: #334155;
+  transform: translateX(5px);
+
+}
+
+
+
+.sidebar svg {
+
+  font-size: 20px;
+
+}
+
+
+
+/* CONTENIDO */
+
+.contenido {
+
+  flex: 1;
+  padding: 35px;
+
+}
+
+
+
+/* ENCABEZADO */
+
+.header-dashboard {
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 15px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+
+}
+
+
+
+.header-dashboard h1 {
+
+  margin: 0;
+
+  color: #1e293b;
+
+}
+
+
+
+.header-dashboard p {
+
+  color: #64748b;
+
+  font-size: 16px;
+
+}
+
+
+
+.fecha {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  background: #e0f2fe;
+
+  padding: 12px 18px;
+
+  border-radius: 10px;
+
+  color: #0369a1;
+
+}
+
+
+
+/* TARJETAS */
+
+.cards {
+
+  margin-top: 30px;
+
+  display: grid;
+
+  grid-template-columns: repeat(4,1fr);
+
+  gap: 20px;
+
+}
+
+
+
+.card {
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+
+  transition: 0.3s;
+
+}
+
+
+
+.card:hover {
+
+  transform: translateY(-5px);
+
+}
+
+
+
+.card h3 {
+
+  color: #475569;
+
+  margin-bottom: 15px;
+
+}
+
+
+
+.card strong {
+
+  font-size: 35px;
+
+  color: #2563eb;
+
+}
+
+
+
+.card p {
+
+  color: #64748b;
+
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+  .cards{
+
+    grid-template-columns: repeat(2,1fr);
+
+  }
+
+
+}
+
+
+
+@media(max-width:600px){
+
+
+  .dashboard{
+
+    flex-direction: column;
+
+  }
+
+
+  .sidebar{
+
+    width:100%;
+
+  }
+
+
+  .cards{
+
+    grid-template-columns:1fr;
+
+  }
+
+
+  .header-dashboard{
+
+    flex-direction:column;
+
+    gap:20px;
+
+  }
+
+
+}
